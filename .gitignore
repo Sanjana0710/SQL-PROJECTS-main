@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Node modules (in case)
+node_modules/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
